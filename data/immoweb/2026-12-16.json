@@ -5,17 +5,16 @@
   "note": null,
   "mode": "requests",
   "pages": 37,
-  "found": 1639,
-  "details": 11,
-  "new": 6,
-  "kept": 235,
+  "found": 1630,
+  "details": 4,
+  "new": 0,
+  "kept": 230,
   "deferred": 0,
   "dropped": {
-   "terreno sotto 200 m²": 661,
-   "lontana dalle stazioni": 210,
-   "giardino non indicato e terreno sotto la soglia": 2,
-   "casa a schiera (2 facciate)": 1,
-   "bici oltre 3 km": 2
+   "terreno sotto 200 m²": 662,
+   "lontana dalle stazioni": 211,
+   "giardino non indicato e terreno sotto la soglia": 1,
+   "casa a schiera (2 facciate)": 3
   }
  },
  "listings": [
@@ -749,55 +748,6 @@
     {
      "date": "2026-10-22",
      "price": 675000
-    }
-   ]
-  },
-  {
-   "id": "immoweb-21781894",
-   "source": "Immoweb",
-   "url": "https://www.immoweb.be/en/classified/21781894",
-   "other_urls": [],
-   "title": "VILLA te koop Hoogveld 6 1702 Dilbeek",
-   "price": 599000,
-   "bedrooms": 4,
-   "type": "open",
-   "facades": 4,
-   "garden": null,
-   "garden_m2": null,
-   "land_m2": 805,
-   "living_m2": 170,
-   "address": "Hoogveld 6",
-   "approx": false,
-   "lat": 50.8726892,
-   "lon": 4.244070000000001,
-   "postcode": "1702",
-   "commune": "Dilbeek",
-   "lang": "nl",
-   "facilities": false,
-   "year": 1972,
-   "condition": "GOOD",
-   "epc_kwh": 323,
-   "epc_score": "D",
-   "new_build": false,
-   "to_verify": [
-    "giardino"
-   ],
-   "station": "Dilbeek",
-   "bike_km": 0.7,
-   "bike_min": 3,
-   "train_min": 26,
-   "train_direct": true,
-   "change_at": null,
-   "peak_am": 2,
-   "peak_pm": 2,
-   "score": 86,
-   "reason": "4 lati, 3′ di bici da Dilbeek, diretto in 26′ con 2 treni/ora",
-   "first_seen": "2026-09-28",
-   "last_seen": "2026-12-16",
-   "price_history": [
-    {
-     "date": "2026-09-28",
-     "price": 599000
     }
    ]
   },
@@ -1562,53 +1512,6 @@
     {
      "date": "2026-12-03",
      "price": 750000
-    }
-   ]
-  },
-  {
-   "id": "immoweb-21497355",
-   "source": "Immoweb",
-   "url": "https://www.immoweb.be/en/classified/21497355",
-   "other_urls": [],
-   "title": "HOUSE te koop Terhulpensesteenweg 396 3090 OVERIJSE",
-   "price": 545000,
-   "bedrooms": 4,
-   "type": "open",
-   "facades": 4,
-   "garden": true,
-   "garden_m2": 2635,
-   "land_m2": 2635,
-   "living_m2": 250,
-   "address": "Terhulpensesteenweg 396",
-   "approx": false,
-   "lat": 50.7514982,
-   "lon": 4.5231922,
-   "postcode": "3090",
-   "commune": "OVERIJSE",
-   "lang": "nl",
-   "facilities": false,
-   "year": 1955,
-   "condition": "TO_RENOVATE",
-   "epc_kwh": 415,
-   "epc_score": "E",
-   "new_build": false,
-   "to_verify": [],
-   "station": "La Hulpe",
-   "bike_km": 2.7,
-   "bike_min": 11,
-   "train_min": 20,
-   "train_direct": true,
-   "change_at": null,
-   "peak_am": 3,
-   "peak_pm": 3,
-   "score": 79,
-   "reason": "4 lati, 11′ di bici da La Hulpe, diretto in 20′ con 3 treni/ora",
-   "first_seen": "2026-09-30",
-   "last_seen": "2026-12-16",
-   "price_history": [
-    {
-     "date": "2026-09-30",
-     "price": 545000
     }
    ]
   },
@@ -3852,6 +3755,106 @@
    ]
   },
   {
+   "id": "immoweb-22067936",
+   "source": "Immoweb",
+   "url": "https://www.immoweb.be/en/classified/22067936",
+   "other_urls": [],
+   "title": "APARTMENT_BLOCK te koop Chaussée de Mons 540 1070 Brussel",
+   "price": 595000,
+   "bedrooms": 4,
+   "type": "unknown",
+   "facades": null,
+   "garden": null,
+   "garden_m2": null,
+   "land_m2": 461,
+   "living_m2": 802,
+   "address": "Chaussée de Mons 540",
+   "approx": false,
+   "lat": 50.8331563,
+   "lon": 4.3133009,
+   "postcode": "1070",
+   "commune": "Brussel",
+   "lang": "bi",
+   "facilities": false,
+   "year": null,
+   "condition": null,
+   "epc_kwh": null,
+   "epc_score": null,
+   "new_build": false,
+   "to_verify": [
+    "lati liberi",
+    "giardino"
+   ],
+   "station": "Bruxelles-Midi / Brussel-Zuid",
+   "bike_km": 2.2,
+   "bike_min": 9,
+   "train_min": 20,
+   "train_direct": true,
+   "change_at": null,
+   "peak_am": 4,
+   "peak_pm": 4,
+   "score": 66,
+   "reason": "9′ di bici da Bruxelles-Midi / Brussel-Zuid, diretto in 20′ con 4 treni/ora",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 595000
+    }
+   ]
+  },
+  {
+   "id": "immoweb-22067935",
+   "source": "Immoweb",
+   "url": "https://www.immoweb.be/en/classified/22067935",
+   "other_urls": [],
+   "title": "MIXED_USE_BUILDING te koop Chaussée de Mons 540 1070 Brussel",
+   "price": 595000,
+   "bedrooms": 4,
+   "type": "unknown",
+   "facades": null,
+   "garden": null,
+   "garden_m2": null,
+   "land_m2": 461,
+   "living_m2": 802,
+   "address": "Chaussée de Mons 540",
+   "approx": false,
+   "lat": 50.8331563,
+   "lon": 4.3133009,
+   "postcode": "1070",
+   "commune": "Brussel",
+   "lang": "bi",
+   "facilities": false,
+   "year": null,
+   "condition": null,
+   "epc_kwh": null,
+   "epc_score": null,
+   "new_build": false,
+   "to_verify": [
+    "lati liberi",
+    "giardino"
+   ],
+   "station": "Bruxelles-Midi / Brussel-Zuid",
+   "bike_km": 2.2,
+   "bike_min": 9,
+   "train_min": 20,
+   "train_direct": true,
+   "change_at": null,
+   "peak_am": 4,
+   "peak_pm": 4,
+   "score": 66,
+   "reason": "9′ di bici da Bruxelles-Midi / Brussel-Zuid, diretto in 20′ con 4 treni/ora",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 595000
+    }
+   ]
+  },
+  {
    "id": "immoweb-21915410",
    "source": "Immoweb",
    "url": "https://www.immoweb.be/en/classified/21915410",
@@ -4088,106 +4091,6 @@
     {
      "date": "2026-11-20",
      "price": 645000
-    }
-   ]
-  },
-  {
-   "id": "immoweb-22067936",
-   "source": "Immoweb",
-   "url": "https://www.immoweb.be/en/classified/22067936",
-   "other_urls": [],
-   "title": "APARTMENT_BLOCK te koop Chaussée de Mons 540 1070 Brussel",
-   "price": 595000,
-   "bedrooms": 4,
-   "type": "unknown",
-   "facades": null,
-   "garden": null,
-   "garden_m2": null,
-   "land_m2": 461,
-   "living_m2": 802,
-   "address": "Chaussée de Mons 540",
-   "approx": false,
-   "lat": 50.8331563,
-   "lon": 4.3133009,
-   "postcode": "1070",
-   "commune": "Brussel",
-   "lang": "bi",
-   "facilities": false,
-   "year": null,
-   "condition": null,
-   "epc_kwh": null,
-   "epc_score": null,
-   "new_build": false,
-   "to_verify": [
-    "lati liberi",
-    "giardino"
-   ],
-   "station": "Bruxelles-Midi / Brussel-Zuid",
-   "bike_km": 2.2,
-   "bike_min": 9,
-   "train_min": 20,
-   "train_direct": true,
-   "change_at": null,
-   "peak_am": 4,
-   "peak_pm": 4,
-   "score": 66,
-   "reason": "9′ di bici da Bruxelles-Midi / Brussel-Zuid, diretto in 20′ con 4 treni/ora",
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "price": 595000
-    }
-   ]
-  },
-  {
-   "id": "immoweb-22067935",
-   "source": "Immoweb",
-   "url": "https://www.immoweb.be/en/classified/22067935",
-   "other_urls": [],
-   "title": "MIXED_USE_BUILDING te koop Chaussée de Mons 540 1070 Brussel",
-   "price": 595000,
-   "bedrooms": 4,
-   "type": "unknown",
-   "facades": null,
-   "garden": null,
-   "garden_m2": null,
-   "land_m2": 461,
-   "living_m2": 802,
-   "address": "Chaussée de Mons 540",
-   "approx": false,
-   "lat": 50.8331563,
-   "lon": 4.3133009,
-   "postcode": "1070",
-   "commune": "Brussel",
-   "lang": "bi",
-   "facilities": false,
-   "year": null,
-   "condition": null,
-   "epc_kwh": null,
-   "epc_score": null,
-   "new_build": false,
-   "to_verify": [
-    "lati liberi",
-    "giardino"
-   ],
-   "station": "Bruxelles-Midi / Brussel-Zuid",
-   "bike_km": 2.2,
-   "bike_min": 9,
-   "train_min": 20,
-   "train_direct": true,
-   "change_at": null,
-   "peak_am": 4,
-   "peak_pm": 4,
-   "score": 66,
-   "reason": "9′ di bici da Bruxelles-Midi / Brussel-Zuid, diretto in 20′ con 4 treni/ora",
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "price": 595000
     }
    ]
   },
@@ -5885,6 +5788,53 @@
    ]
   },
   {
+   "id": "immoweb-22068249",
+   "source": "Immoweb",
+   "url": "https://www.immoweb.be/en/classified/22068249",
+   "other_urls": [],
+   "title": "VILLA te koop Avenue des Renoncules 18 1300 Limal",
+   "price": 595000,
+   "bedrooms": 4,
+   "type": "open",
+   "facades": 4,
+   "garden": true,
+   "garden_m2": 850,
+   "land_m2": 1000,
+   "living_m2": 185,
+   "address": "Avenue des Renoncules 18",
+   "approx": false,
+   "lat": 50.706333,
+   "lon": 4.5486403,
+   "postcode": "1300",
+   "commune": "Limal",
+   "lang": "fr",
+   "facilities": false,
+   "year": 1989,
+   "condition": "AS_NEW",
+   "epc_kwh": 273,
+   "epc_score": "D",
+   "new_build": false,
+   "to_verify": [],
+   "station": "Rixensart",
+   "bike_km": 2.8,
+   "bike_min": 12,
+   "train_min": 26,
+   "train_direct": true,
+   "change_at": null,
+   "peak_am": 3,
+   "peak_pm": 3,
+   "score": 57,
+   "reason": "4 lati, 12′ di bici da Rixensart, diretto in 26′ con 3 treni/ora",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 595000
+    }
+   ]
+  },
+  {
    "id": "immoweb-21792221",
    "source": "Immoweb",
    "url": "https://www.immoweb.be/en/classified/21792221",
@@ -6026,53 +5976,6 @@
     {
      "date": "2026-11-06",
      "price": 795000
-    }
-   ]
-  },
-  {
-   "id": "immoweb-22068249",
-   "source": "Immoweb",
-   "url": "https://www.immoweb.be/en/classified/22068249",
-   "other_urls": [],
-   "title": "VILLA te koop Avenue des Renoncules 18 1300 Limal",
-   "price": 595000,
-   "bedrooms": 4,
-   "type": "open",
-   "facades": 4,
-   "garden": true,
-   "garden_m2": 850,
-   "land_m2": 1000,
-   "living_m2": 185,
-   "address": "Avenue des Renoncules 18",
-   "approx": false,
-   "lat": 50.706333,
-   "lon": 4.5486403,
-   "postcode": "1300",
-   "commune": "Limal",
-   "lang": "fr",
-   "facilities": false,
-   "year": 1989,
-   "condition": "AS_NEW",
-   "epc_kwh": 273,
-   "epc_score": "D",
-   "new_build": false,
-   "to_verify": [],
-   "station": "Rixensart",
-   "bike_km": 2.8,
-   "bike_min": 12,
-   "train_min": 26,
-   "train_direct": true,
-   "change_at": null,
-   "peak_am": 3,
-   "peak_pm": 3,
-   "score": 57,
-   "reason": "4 lati, 12′ di bici da Rixensart, diretto in 26′ con 3 treni/ora",
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "price": 595000
     }
    ]
   },
@@ -6587,53 +6490,6 @@
     {
      "date": "2026-09-30",
      "price": 625000
-    }
-   ]
-  },
-  {
-   "id": "immoweb-21887774",
-   "source": "Immoweb",
-   "url": "https://www.immoweb.be/en/classified/21887774",
-   "other_urls": [],
-   "title": "HOUSE te koop Avenue De La Closière 5 1410 Waterloo",
-   "price": 735000,
-   "bedrooms": 5,
-   "type": "open",
-   "facades": 4,
-   "garden": true,
-   "garden_m2": 1,
-   "land_m2": 1525,
-   "living_m2": 248,
-   "address": "Avenue De La Closière 5",
-   "approx": false,
-   "lat": 50.7083759,
-   "lon": 4.3889871,
-   "postcode": "1410",
-   "commune": "Waterloo",
-   "lang": "fr",
-   "facilities": false,
-   "year": 1973,
-   "condition": "TO_BE_DONE_UP",
-   "epc_kwh": 166,
-   "epc_score": "B",
-   "new_build": false,
-   "to_verify": [],
-   "station": "Waterloo",
-   "bike_km": 2.0,
-   "bike_min": 8,
-   "train_min": 30,
-   "train_direct": true,
-   "change_at": null,
-   "peak_am": 2,
-   "peak_pm": 2,
-   "score": 54,
-   "reason": "4 lati, 8′ di bici da Waterloo, diretto in 30′ con 2 treni/ora",
-   "first_seen": "2026-10-04",
-   "last_seen": "2026-12-16",
-   "price_history": [
-    {
-     "date": "2026-10-04",
-     "price": 735000
     }
    ]
   },
@@ -7248,55 +7104,6 @@
     {
      "date": "2026-11-13",
      "price": 597463
-    }
-   ]
-  },
-  {
-   "id": "immoweb-22044752",
-   "source": "Immoweb",
-   "url": "https://www.immoweb.be/en/classified/22044752",
-   "other_urls": [],
-   "title": "VILLA te koop Vissegatstraat 52 3070 Kortenberg",
-   "price": 765000,
-   "bedrooms": 4,
-   "type": "open",
-   "facades": 4,
-   "garden": null,
-   "garden_m2": null,
-   "land_m2": 1251,
-   "living_m2": 251,
-   "address": "Vissegatstraat 52",
-   "approx": false,
-   "lat": 50.90676089999999,
-   "lon": 4.5748108,
-   "postcode": "3070",
-   "commune": "Kortenberg",
-   "lang": "nl",
-   "facilities": false,
-   "year": 1997,
-   "condition": "AS_NEW",
-   "epc_kwh": 193,
-   "epc_score": "B",
-   "new_build": false,
-   "to_verify": [
-    "giardino"
-   ],
-   "station": "Kortenberg",
-   "bike_km": 2.8,
-   "bike_min": 12,
-   "train_min": 25,
-   "train_direct": true,
-   "change_at": null,
-   "peak_am": 1,
-   "peak_pm": 1,
-   "score": 52,
-   "reason": "4 lati, 12′ di bici da Kortenberg, diretto in 25′ con 1 treni/ora",
-   "first_seen": "2026-12-06",
-   "last_seen": "2026-12-16",
-   "price_history": [
-    {
-     "date": "2026-12-06",
-     "price": 765000
     }
    ]
   },
@@ -9470,6 +9277,108 @@
    ]
   },
   {
+   "id": "immoweb-21920458",
+   "source": "Immoweb",
+   "url": "https://www.immoweb.be/en/classified/21920458",
+   "other_urls": [],
+   "title": "VILLA te koop 1410 Waterloo",
+   "price": 650000,
+   "bedrooms": 4,
+   "type": "open",
+   "facades": 4,
+   "garden": true,
+   "garden_m2": 200,
+   "land_m2": 480,
+   "living_m2": 230,
+   "address": null,
+   "approx": true,
+   "lat": 50.71736,
+   "lon": 4.3978,
+   "postcode": "1410",
+   "commune": "Waterloo",
+   "lang": "fr",
+   "facilities": false,
+   "year": 1980,
+   "condition": "AS_NEW",
+   "epc_kwh": 248,
+   "epc_score": "C",
+   "new_build": false,
+   "to_verify": [
+    "posizione",
+    "distanza bici"
+   ],
+   "position": "centro del codice postale",
+   "station": "Waterloo",
+   "bike_km": null,
+   "bike_min": null,
+   "train_min": 30,
+   "train_direct": true,
+   "change_at": null,
+   "peak_am": 2,
+   "peak_pm": 2,
+   "score": 39,
+   "reason": "4 lati, bici da verificare da Waterloo, diretto in 30′ con 2 treni/ora",
+   "first_seen": "2026-10-17",
+   "last_seen": "2026-12-16",
+   "price_history": [
+    {
+     "date": "2026-10-17",
+     "price": 650000
+    }
+   ]
+  },
+  {
+   "id": "immoweb-22066222",
+   "source": "Immoweb",
+   "url": "https://www.immoweb.be/en/classified/22066222",
+   "other_urls": [],
+   "title": "VILLA te koop 1420 Braine-l'Alleud",
+   "price": 625000,
+   "bedrooms": 5,
+   "type": "open",
+   "facades": 4,
+   "garden": true,
+   "garden_m2": 350,
+   "land_m2": 571,
+   "living_m2": 300,
+   "address": null,
+   "approx": true,
+   "lat": 50.69409,
+   "lon": 4.35481,
+   "postcode": "1420",
+   "commune": "Braine-l'Alleud",
+   "lang": "fr",
+   "facilities": false,
+   "year": 1979,
+   "condition": "TO_BE_DONE_UP",
+   "epc_kwh": 329,
+   "epc_score": "D",
+   "new_build": false,
+   "to_verify": [
+    "posizione",
+    "distanza bici"
+   ],
+   "position": "centro del codice postale",
+   "station": "Waterloo",
+   "bike_km": null,
+   "bike_min": null,
+   "train_min": 30,
+   "train_direct": true,
+   "change_at": null,
+   "peak_am": 2,
+   "peak_pm": 2,
+   "score": 39,
+   "reason": "4 lati, bici da verificare da Waterloo, diretto in 30′ con 2 treni/ora",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 625000
+    }
+   ]
+  },
+  {
    "id": "immoweb-21985739",
    "source": "Immoweb",
    "url": "https://www.immoweb.be/en/classified/21985739",
@@ -9670,57 +9579,6 @@
     {
      "date": "2026-10-21",
      "price": 695000
-    }
-   ]
-  },
-  {
-   "id": "immoweb-21920458",
-   "source": "Immoweb",
-   "url": "https://www.immoweb.be/en/classified/21920458",
-   "other_urls": [],
-   "title": "VILLA te koop 1410 Waterloo",
-   "price": 650000,
-   "bedrooms": 4,
-   "type": "open",
-   "facades": 4,
-   "garden": true,
-   "garden_m2": 200,
-   "land_m2": 480,
-   "living_m2": 230,
-   "address": null,
-   "approx": true,
-   "lat": 50.71736,
-   "lon": 4.3978,
-   "postcode": "1410",
-   "commune": "Waterloo",
-   "lang": "fr",
-   "facilities": false,
-   "year": 1980,
-   "condition": "AS_NEW",
-   "epc_kwh": 248,
-   "epc_score": "C",
-   "new_build": false,
-   "to_verify": [
-    "posizione",
-    "distanza bici"
-   ],
-   "position": "centro del codice postale",
-   "station": "Waterloo",
-   "bike_km": null,
-   "bike_min": null,
-   "train_min": 30,
-   "train_direct": true,
-   "change_at": null,
-   "peak_am": 2,
-   "peak_pm": 2,
-   "score": 39,
-   "reason": "4 lati, bici da verificare da Waterloo, diretto in 30′ con 2 treni/ora",
-   "first_seen": "2026-10-17",
-   "last_seen": "2026-12-16",
-   "price_history": [
-    {
-     "date": "2026-10-17",
-     "price": 650000
     }
    ]
   },
@@ -10078,57 +9936,6 @@
     {
      "date": "2026-10-02",
      "price": 650000
-    }
-   ]
-  },
-  {
-   "id": "immoweb-22066222",
-   "source": "Immoweb",
-   "url": "https://www.immoweb.be/en/classified/22066222",
-   "other_urls": [],
-   "title": "VILLA te koop 1420 Braine-l'Alleud",
-   "price": 625000,
-   "bedrooms": 5,
-   "type": "open",
-   "facades": 4,
-   "garden": true,
-   "garden_m2": 350,
-   "land_m2": 571,
-   "living_m2": 300,
-   "address": null,
-   "approx": true,
-   "lat": 50.69409,
-   "lon": 4.35481,
-   "postcode": "1420",
-   "commune": "Braine-l'Alleud",
-   "lang": "fr",
-   "facilities": false,
-   "year": 1979,
-   "condition": "TO_BE_DONE_UP",
-   "epc_kwh": 329,
-   "epc_score": "D",
-   "new_build": false,
-   "to_verify": [
-    "posizione",
-    "distanza bici"
-   ],
-   "position": "centro del codice postale",
-   "station": "Waterloo",
-   "bike_km": null,
-   "bike_min": null,
-   "train_min": 30,
-   "train_direct": true,
-   "change_at": null,
-   "peak_am": 2,
-   "peak_pm": 2,
-   "score": 39,
-   "reason": "4 lati, bici da verificare da Waterloo, diretto in 30′ con 2 treni/ora",
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "price": 625000
     }
    ]
   },
@@ -10763,57 +10570,6 @@
    ]
   },
   {
-   "id": "immoweb-21958448",
-   "source": "Immoweb",
-   "url": "https://www.immoweb.be/en/classified/21958448",
-   "other_urls": [],
-   "title": "HOUSE te koop 1420 Braine-l'Alleud",
-   "price": 799000,
-   "bedrooms": 5,
-   "type": "open",
-   "facades": 4,
-   "garden": true,
-   "garden_m2": 350,
-   "land_m2": 520,
-   "living_m2": 304,
-   "address": null,
-   "approx": true,
-   "lat": 50.69409,
-   "lon": 4.35481,
-   "postcode": "1420",
-   "commune": "Braine-l'Alleud",
-   "lang": "fr",
-   "facilities": false,
-   "year": 1998,
-   "condition": "AS_NEW",
-   "epc_kwh": 210,
-   "epc_score": "C",
-   "new_build": false,
-   "to_verify": [
-    "posizione",
-    "distanza bici"
-   ],
-   "position": "centro del codice postale",
-   "station": "Waterloo",
-   "bike_km": null,
-   "bike_min": null,
-   "train_min": 30,
-   "train_direct": true,
-   "change_at": null,
-   "peak_am": 2,
-   "peak_pm": 2,
-   "score": 34,
-   "reason": "4 lati, bici da verificare da Waterloo, diretto in 30′ con 2 treni/ora",
-   "first_seen": "2026-11-02",
-   "last_seen": "2026-12-16",
-   "price_history": [
-    {
-     "date": "2026-11-02",
-     "price": 799000
-    }
-   ]
-  },
-  {
    "id": "immoweb-22047287",
    "source": "Immoweb",
    "url": "https://www.immoweb.be/en/classified/22047287",
@@ -10912,6 +10668,57 @@
     {
      "date": "2026-11-16",
      "price": 765000
+    }
+   ]
+  },
+  {
+   "id": "immoweb-21958448",
+   "source": "Immoweb",
+   "url": "https://www.immoweb.be/en/classified/21958448",
+   "other_urls": [],
+   "title": "HOUSE te koop 1420 Braine-l'Alleud",
+   "price": 799000,
+   "bedrooms": 5,
+   "type": "open",
+   "facades": 4,
+   "garden": true,
+   "garden_m2": 350,
+   "land_m2": 520,
+   "living_m2": 304,
+   "address": null,
+   "approx": true,
+   "lat": 50.69409,
+   "lon": 4.35481,
+   "postcode": "1420",
+   "commune": "Braine-l'Alleud",
+   "lang": "fr",
+   "facilities": false,
+   "year": 1998,
+   "condition": "AS_NEW",
+   "epc_kwh": 210,
+   "epc_score": "C",
+   "new_build": false,
+   "to_verify": [
+    "posizione",
+    "distanza bici"
+   ],
+   "position": "centro del codice postale",
+   "station": "Waterloo",
+   "bike_km": null,
+   "bike_min": null,
+   "train_min": 30,
+   "train_direct": true,
+   "change_at": null,
+   "peak_am": 2,
+   "peak_pm": 2,
+   "score": 34,
+   "reason": "4 lati, bici da verificare da Waterloo, diretto in 30′ con 2 treni/ora",
+   "first_seen": "2026-11-02",
+   "last_seen": "2026-12-16",
+   "price_history": [
+    {
+     "date": "2026-11-02",
+     "price": 799000
     }
    ]
   },
@@ -11217,57 +11024,6 @@
    "price_history": [
     {
      "date": "2026-10-01",
-     "price": 795000
-    }
-   ]
-  },
-  {
-   "id": "immoweb-21072723",
-   "source": "Immoweb",
-   "url": "https://www.immoweb.be/en/classified/21072723",
-   "other_urls": [],
-   "title": "VILLA te koop 1410 Waterloo",
-   "price": 795000,
-   "bedrooms": 5,
-   "type": "open",
-   "facades": 4,
-   "garden": true,
-   "garden_m2": 889,
-   "land_m2": 889,
-   "living_m2": 310,
-   "address": null,
-   "approx": true,
-   "lat": 50.71736,
-   "lon": 4.3978,
-   "postcode": "1410",
-   "commune": "Waterloo",
-   "lang": "fr",
-   "facilities": false,
-   "year": 1971,
-   "condition": "AS_NEW",
-   "epc_kwh": 184,
-   "epc_score": "C",
-   "new_build": false,
-   "to_verify": [
-    "posizione",
-    "distanza bici"
-   ],
-   "position": "centro del codice postale",
-   "station": "Waterloo",
-   "bike_km": null,
-   "bike_min": null,
-   "train_min": 30,
-   "train_direct": true,
-   "change_at": null,
-   "peak_am": 2,
-   "peak_pm": 2,
-   "score": 34,
-   "reason": "4 lati, bici da verificare da Waterloo, diretto in 30′ con 2 treni/ora",
-   "first_seen": "2026-10-02",
-   "last_seen": "2026-12-16",
-   "price_history": [
-    {
-     "date": "2026-10-02",
      "price": 795000
     }
    ]

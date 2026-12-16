@@ -30710,5 +30710,29 @@
     "price": 625000
    }
   ]
+ },
+ "immoweb-21241864": {
+  "id": "immoweb-21241864",
+  "price": null,
+  "dropped": "giardino non indicato e terreno sotto la soglia",
+  "last_seen": "2026-12-16"
+ },
+ "immoweb-22068434": {
+  "id": "immoweb-22068434",
+  "price": 449000,
+  "dropped": "casa a schiera (2 facciate)",
+  "last_seen": "2026-12-16"
+ },
+ "immoweb-22069861": {
+  "id": "immoweb-22069861",
+  "price": 340000,
+  "dropped": "casa a schiera (2 facciate)",
+  "last_seen": "2026-12-16"
+ },
+ "immoweb-21695841": {
+  "id": "immoweb-21695841",
+  "price": 730000,
+  "dropped": "casa a schiera (2 facciate)",
+  "last_seen": "2026-12-16"
  }
 }
