@@ -1,0 +1,16 @@
+{
+ "date": "2027-01-02",
+ "summary": {
+  "status": "blocked",
+  "note": "HTTP 403, anti-bot o blocco del sito (cloudscraper)",
+  "mode": "cloudscraper",
+  "pages": 0,
+  "found": 0,
+  "details": 0,
+  "new": 0,
+  "kept": 0,
+  "deferred": 0,
+  "dropped": {}
+ },
+ "listings": []
+}
